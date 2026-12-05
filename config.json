@@ -825,16 +825,10 @@
   "330851414": [
    "sob_encomenda"
   ],
-  "330852881": [
-   "sob_encomenda"
-  ],
   "330853285": [
    "lancamento"
   ],
   "330854504": [
-   "sob_encomenda"
-  ],
-  "330879732": [
    "sob_encomenda"
   ],
   "330880166": [
@@ -28774,6 +28768,6 @@
   ]
  },
  "source_products_walked": 16875,
- "updated_at": "2026-12-05T02:45:37.941505+00:00",
+ "updated_at": "2026-12-05T03:20:13.075616+00:00",
  "version": 1
 }
