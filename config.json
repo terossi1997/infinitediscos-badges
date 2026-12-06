@@ -6428,7 +6428,6 @@
    "lancamento"
   ],
   "362231396": [
-   "lancamento",
    "sob_encomenda"
   ],
   "362232769": [
@@ -6444,11 +6443,9 @@
    "lancamento"
   ],
   "362235357": [
-   "lancamento",
    "sob_encomenda"
   ],
   "362235414": [
-   "lancamento",
    "sob_encomenda"
   ],
   "362236124": [
@@ -28193,6 +28190,6 @@
   ]
  },
  "source_products_walked": 17154,
- "updated_at": "2026-12-06T07:18:41.747316+00:00",
+ "updated_at": "2026-12-06T07:45:10.360380+00:00",
  "version": 1
 }
