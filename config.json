@@ -27779,6 +27779,10 @@
   "386116707": [
    "lancamento"
   ],
+  "386116717": [
+   "lancamento",
+   "sob_encomenda"
+  ],
   "386116728": [
    "lancamento"
   ],
@@ -28613,6 +28617,10 @@
   "386127808": [
    "lancamento"
   ],
+  "386127813": [
+   "lancamento",
+   "pre_venda"
+  ],
   "386127821": [
    "lancamento",
    "pre_venda"
@@ -28722,6 +28730,6 @@
   ]
  },
  "source_products_walked": 17648,
- "updated_at": "2026-12-07T06:33:24.134786+00:00",
+ "updated_at": "2026-12-07T07:25:16.726450+00:00",
  "version": 1
 }
