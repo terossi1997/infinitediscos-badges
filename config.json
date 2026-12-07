@@ -26913,9 +26913,6 @@
   "386068752": [
    "lancamento"
   ],
-  "386068756": [
-   "lancamento"
-  ],
   "386068759": [
    "lancamento"
   ],
@@ -27387,7 +27384,8 @@
    "lancamento"
   ],
   "386108514": [
-   "lancamento"
+   "lancamento",
+   "pre_venda"
   ],
   "386108529": [
    "lancamento",
@@ -27438,9 +27436,6 @@
    "lancamento"
   ],
   "386111046": [
-   "lancamento"
-  ],
-  "386111055": [
    "lancamento"
   ],
   "386111066": [
@@ -28673,9 +28668,6 @@
   "386128868": [
    "lancamento"
   ],
-  "386128872": [
-   "lancamento"
-  ],
   "386128877": [
    "lancamento"
   ],
@@ -28728,7 +28720,7 @@
    "lancamento"
   ]
  },
- "source_products_walked": 17648,
- "updated_at": "2026-12-07T08:25:19.452870+00:00",
+ "source_products_walked": 17645,
+ "updated_at": "2026-12-07T09:19:59.939841+00:00",
  "version": 1
 }
