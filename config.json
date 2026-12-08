@@ -4143,6 +4143,9 @@
   "361154558": [
    "lancamento"
   ],
+  "361158021": [
+   "sob_encomenda"
+  ],
   "361160167": [
    "sob_encomenda"
   ],
@@ -8503,6 +8506,9 @@
    "sob_encomenda"
   ],
   "364570021": [
+   "sob_encomenda"
+  ],
+  "364571238": [
    "sob_encomenda"
   ],
   "364571355": [
@@ -27830,6 +27836,6 @@
   ]
  },
  "source_products_walked": 17637,
- "updated_at": "2026-12-08T01:23:34.057212+00:00",
+ "updated_at": "2026-12-08T01:34:31.070275+00:00",
  "version": 1
 }
