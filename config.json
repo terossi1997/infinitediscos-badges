@@ -1848,18 +1848,6 @@
   "345688735": [
    "lancamento"
   ],
-  "345719700": [
-   "lancamento"
-  ],
-  "345818933": [
-   "lancamento"
-  ],
-  "345826018": [
-   "lancamento"
-  ],
-  "345826688": [
-   "lancamento"
-  ],
   "345827554": [
    "lancamento"
   ],
@@ -2444,81 +2432,20 @@
   "357493551": [
    "lancamento"
   ],
-  "357542886": [
-   "lancamento"
-  ],
-  "357542908": [
-   "lancamento"
-  ],
   "357542952": [
    "lancamento"
   ],
-  "357543022": [
-   "lancamento"
-  ],
-  "357543036": [
-   "lancamento"
-  ],
-  "357543056": [
-   "lancamento"
-  ],
   "357544189": [
-   "lancamento"
-  ],
-  "357544357": [
-   "lancamento"
-  ],
-  "357544930": [
-   "lancamento"
-  ],
-  "357544956": [
-   "lancamento"
-  ],
-  "357544970": [
-   "lancamento"
-  ],
-  "357544978": [
-   "lancamento"
-  ],
-  "357544999": [
-   "lancamento"
-  ],
-  "357547237": [
-   "lancamento"
-  ],
-  "357547271": [
-   "lancamento"
-  ],
-  "357547338": [
-   "lancamento"
-  ],
-  "357549389": [
-   "lancamento"
-  ],
-  "357549436": [
-   "lancamento"
-  ],
-  "357549446": [
    "lancamento"
   ],
   "357549463": [
    "sob_encomenda"
   ],
   "357551251": [
-   "lancamento",
    "sob_encomenda"
   ],
   "357551261": [
    "sob_encomenda"
-  ],
-  "357553689": [
-   "lancamento"
-  ],
-  "357553701": [
-   "lancamento"
-  ],
-  "357553788": [
-   "lancamento"
   ],
   "357598575": [
    "lancamento"
@@ -2548,12 +2475,6 @@
    "sob_encomenda"
   ],
   "357690429": [
-   "lancamento"
-  ],
-  "357690443": [
-   "lancamento"
-  ],
-  "357690445": [
    "lancamento"
   ],
   "357721708": [
@@ -7894,12 +7815,6 @@
   "364601724": [
    "sob_encomenda"
   ],
-  "364603664": [
-   "lancamento"
-  ],
-  "364603743": [
-   "lancamento"
-  ],
   "364604399": [
    "sob_encomenda"
   ],
@@ -8918,7 +8833,6 @@
    "sob_encomenda"
   ],
   "372950756": [
-   "lancamento",
    "pre_venda"
   ],
   "372950875": [
@@ -26994,6 +26908,6 @@
   ]
  },
  "source_products_walked": 17637,
- "updated_at": "2026-12-08T11:25:21.670488+00:00",
+ "updated_at": "2026-12-08T11:55:36.982714+00:00",
  "version": 1
 }
