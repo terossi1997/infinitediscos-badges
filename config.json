@@ -1767,6 +1767,9 @@
   "344886059": [
    "sob_encomenda"
   ],
+  "345042712": [
+   "lancamento"
+  ],
   "345063317": [
    "sob_encomenda"
   ],
@@ -2730,9 +2733,6 @@
   "359079549": [
    "sob_encomenda"
   ],
-  "359079633": [
-   "sob_encomenda"
-  ],
   "359080046": [
    "lancamento"
   ],
@@ -2977,9 +2977,6 @@
    "sob_encomenda"
   ],
   "359187431": [
-   "sob_encomenda"
-  ],
-  "359187440": [
    "sob_encomenda"
   ],
   "359187467": [
@@ -4958,9 +4955,6 @@
   ],
   "364338643": [
    "lancamento"
-  ],
-  "364338940": [
-   "sob_encomenda"
   ],
   "364339258": [
    "sob_encomenda"
@@ -26616,6 +26610,6 @@
   ]
  },
  "source_products_walked": 17637,
- "updated_at": "2026-12-09T01:27:59.164715+00:00",
+ "updated_at": "2026-12-09T01:40:10.249389+00:00",
  "version": 1
 }
