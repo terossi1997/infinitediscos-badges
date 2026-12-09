@@ -20030,6 +20030,9 @@
   "382743260": [
    "lancamento"
   ],
+  "382743263": [
+   "lancamento"
+  ],
   "382743266": [
    "lancamento"
   ],
@@ -21580,8 +21583,7 @@
    "lancamento"
   ],
   "382752418": [
-   "lancamento",
-   "pre_venda"
+   "lancamento"
   ],
   "382752419": [
    "lancamento"
@@ -26481,6 +26483,6 @@
   ]
  },
  "source_products_walked": 17637,
- "updated_at": "2026-12-09T02:29:41.694525+00:00",
+ "updated_at": "2026-12-09T02:41:03.986124+00:00",
  "version": 1
 }
