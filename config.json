@@ -7535,7 +7535,8 @@
    "sob_encomenda"
   ],
   "364739500": [
-   "lancamento"
+   "lancamento",
+   "sob_encomenda"
   ],
   "364739513": [
    "lancamento"
@@ -25982,6 +25983,6 @@
   ]
  },
  "source_products_walked": 17637,
- "updated_at": "2026-12-10T01:45:30.184915+00:00",
+ "updated_at": "2026-12-10T01:56:46.865464+00:00",
  "version": 1
 }
