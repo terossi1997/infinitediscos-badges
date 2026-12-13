@@ -41318,8 +41318,7 @@
    "lancamento"
   ],
   "386930669": [
-   "lancamento",
-   "sob_encomenda"
+   "lancamento"
   ],
   "386930678": [
    "lancamento"
@@ -76510,7 +76509,8 @@
    "lancamento"
   ],
   "387463287": [
-   "lancamento"
+   "lancamento",
+   "sob_encomenda"
   ],
   "387463330": [
    "lancamento",
@@ -133697,6 +133697,6 @@
   ]
  },
  "source_products_walked": 53238,
- "updated_at": "2026-12-13T06:27:22.904987+00:00",
+ "updated_at": "2026-12-13T07:06:34.340598+00:00",
  "version": 1
 }
