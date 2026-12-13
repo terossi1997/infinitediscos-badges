@@ -2199,9 +2199,6 @@
   "358157381": [
    "lancamento"
   ],
-  "358168889": [
-   "lancamento"
-  ],
   "358168939": [
    "lancamento"
   ],
@@ -3791,7 +3788,6 @@
    "sob_encomenda"
   ],
   "362245495": [
-   "lancamento",
    "sob_encomenda"
   ],
   "362245503": [
@@ -32987,8 +32983,7 @@
    "sob_encomenda"
   ],
   "386918819": [
-   "lancamento",
-   "sob_encomenda"
+   "lancamento"
   ],
   "386918824": [
    "lancamento"
@@ -133680,6 +133675,6 @@
   ]
  },
  "source_products_walked": 53238,
- "updated_at": "2026-12-13T10:01:40.835895+00:00",
+ "updated_at": "2026-12-13T10:39:57.203933+00:00",
  "version": 1
 }
