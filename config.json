@@ -4482,6 +4482,9 @@
   "364460547": [
    "oferta"
   ],
+  "364460564": [
+   "sob_encomenda"
+  ],
   "364461221": [
    "sob_encomenda"
   ],
@@ -54100,7 +54103,8 @@
    "lancamento"
   ],
   "387065062": [
-   "lancamento"
+   "lancamento",
+   "sob_encomenda"
   ],
   "387065096": [
    "lancamento"
@@ -131920,6 +131924,6 @@
   ]
  },
  "source_products_walked": 53008,
- "updated_at": "2026-12-15T13:58:45.247102+00:00",
+ "updated_at": "2026-12-15T14:52:26.640006+00:00",
  "version": 1
 }
