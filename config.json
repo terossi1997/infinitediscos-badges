@@ -3163,22 +3163,13 @@
   "362238560": [
    "sob_encomenda"
   ],
-  "362238712": [
-   "sob_encomenda"
-  ],
   "362238728": [
    "sob_encomenda"
   ],
   "362238743": [
    "sob_encomenda"
   ],
-  "362238995": [
-   "sob_encomenda"
-  ],
   "362239007": [
-   "sob_encomenda"
-  ],
-  "362239024": [
    "sob_encomenda"
   ],
   "362239187": [
@@ -3194,9 +3185,6 @@
    "sob_encomenda"
   ],
   "362239538": [
-   "sob_encomenda"
-  ],
-  "362239549": [
    "sob_encomenda"
   ],
   "362239563": [
@@ -131785,6 +131773,6 @@
   ]
  },
  "source_products_walked": 52920,
- "updated_at": "2026-12-20T04:44:42.782905+00:00",
+ "updated_at": "2026-12-20T05:26:48.836098+00:00",
  "version": 1
 }
