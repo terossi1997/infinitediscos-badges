@@ -268,7 +268,13 @@
   "324706710": [
    "lancamento"
   ],
+  "324855380": [
+   "lancamento"
+  ],
   "324857986": [
+   "lancamento"
+  ],
+  "324861568": [
    "lancamento"
   ],
   "324864238": [
@@ -368,6 +374,9 @@
    "sob_encomenda"
   ],
   "326220903": [
+   "sob_encomenda"
+  ],
+  "326222274": [
    "sob_encomenda"
   ],
   "326225504": [
@@ -753,6 +762,9 @@
   "332088676": [
    "lancamento"
   ],
+  "332122839": [
+   "lancamento"
+  ],
   "333930310": [
    "sob_encomenda"
   ],
@@ -1068,6 +1080,9 @@
   ],
   "342100652": [
    "lancamento"
+  ],
+  "342228344": [
+   "sob_encomenda"
   ],
   "342230204": [
    "lancamento"
@@ -3553,9 +3568,6 @@
   "364389232": [
    "lancamento"
   ],
-  "364389324": [
-   "lancamento"
-  ],
   "364389951": [
    "sob_encomenda"
   ],
@@ -4456,6 +4468,9 @@
   "364516766": [
    "sob_encomenda"
   ],
+  "364516889": [
+   "sob_encomenda"
+  ],
   "364516893": [
    "sob_encomenda"
   ],
@@ -4559,7 +4574,8 @@
    "sob_encomenda"
   ],
   "364527542": [
-   "lancamento"
+   "lancamento",
+   "sob_encomenda"
   ],
   "364527832": [
    "sob_encomenda"
@@ -4670,6 +4686,9 @@
   ],
   "364549957": [
    "sob_encomenda"
+  ],
+  "364551093": [
+   "lancamento"
   ],
   "364551150": [
    "sob_encomenda"
@@ -5879,6 +5898,9 @@
   "382480145": [
    "pre_venda"
   ],
+  "382480172": [
+   "lancamento"
+  ],
   "382480209": [
    "lancamento"
   ],
@@ -6333,9 +6355,6 @@
   "382503137": [
    "lancamento"
   ],
-  "382503148": [
-   "lancamento"
-  ],
   "382503184": [
    "lancamento",
    "sob_encomenda"
@@ -6350,9 +6369,6 @@
    "lancamento"
   ],
   "382503597": [
-   "lancamento"
-  ],
-  "382503609": [
    "lancamento"
   ],
   "382503614": [
@@ -6379,9 +6395,6 @@
   "382503956": [
    "lancamento"
   ],
-  "382503964": [
-   "lancamento"
-  ],
   "382503987": [
    "lancamento"
   ],
@@ -6391,25 +6404,10 @@
   "382504305": [
    "lancamento"
   ],
-  "382504317": [
-   "lancamento"
-  ],
   "382504329": [
    "lancamento"
   ],
-  "382504368": [
-   "lancamento"
-  ],
-  "382504809": [
-   "lancamento"
-  ],
   "382504818": [
-   "lancamento"
-  ],
-  "382504837": [
-   "lancamento"
-  ],
-  "382504850": [
    "lancamento"
   ],
   "382504859": [
@@ -6428,19 +6426,7 @@
    "lancamento",
    "sob_encomenda"
   ],
-  "382505266": [
-   "lancamento"
-  ],
   "382505277": [
-   "lancamento"
-  ],
-  "382505297": [
-   "lancamento"
-  ],
-  "382505311": [
-   "lancamento"
-  ],
-  "382505325": [
    "lancamento"
   ],
   "382505662": [
@@ -6480,9 +6466,6 @@
    "lancamento"
   ],
   "382506520": [
-   "lancamento"
-  ],
-  "382506529": [
    "lancamento"
   ],
   "382506539": [
@@ -9867,25 +9850,10 @@
   "382729909": [
    "lancamento"
   ],
-  "382730048": [
-   "lancamento"
-  ],
   "382730050": [
    "lancamento"
   ],
-  "382730057": [
-   "lancamento"
-  ],
-  "382730060": [
-   "lancamento"
-  ],
-  "382730064": [
-   "lancamento"
-  ],
   "382730068": [
-   "lancamento"
-  ],
-  "382730073": [
    "lancamento"
   ],
   "382730075": [
@@ -9930,34 +9898,16 @@
   "382730131": [
    "lancamento"
   ],
-  "382730134": [
-   "lancamento"
-  ],
   "382730137": [
    "lancamento"
   ],
   "382730139": [
    "lancamento"
   ],
-  "382730144": [
-   "lancamento"
-  ],
   "382730147": [
    "lancamento"
   ],
-  "382730148": [
-   "lancamento"
-  ],
-  "382730151": [
-   "lancamento"
-  ],
-  "382730355": [
-   "lancamento"
-  ],
   "382730387": [
-   "lancamento"
-  ],
-  "382730391": [
    "lancamento"
   ],
   "382730393": [
@@ -9979,90 +9929,24 @@
    "lancamento"
   ],
   "382730418": [
-   "lancamento",
    "pre_venda"
   ],
   "382730422": [
-   "lancamento",
    "pre_venda"
   ],
   "382730426": [
-   "lancamento",
    "pre_venda"
   ],
-  "382730430": [
-   "lancamento"
-  ],
-  "382730432": [
-   "lancamento"
-  ],
-  "382730434": [
-   "lancamento"
-  ],
-  "382730437": [
-   "lancamento"
-  ],
   "382730457": [
-   "lancamento"
-  ],
-  "382730460": [
-   "lancamento"
-  ],
-  "382730463": [
    "lancamento"
   ],
   "382730465": [
    "lancamento"
   ],
-  "382730467": [
-   "lancamento"
-  ],
-  "382730469": [
-   "lancamento"
-  ],
-  "382730473": [
-   "lancamento"
-  ],
-  "382730476": [
-   "lancamento"
-  ],
-  "382730568": [
-   "lancamento"
-  ],
-  "382730571": [
-   "lancamento"
-  ],
-  "382730578": [
-   "lancamento"
-  ],
-  "382730580": [
-   "lancamento"
-  ],
-  "382730584": [
-   "lancamento"
-  ],
-  "382730595": [
-   "lancamento"
-  ],
-  "382730601": [
-   "lancamento"
-  ],
-  "382730606": [
-   "lancamento"
-  ],
-  "382730610": [
-   "lancamento"
-  ],
   "382730615": [
    "lancamento"
   ],
-  "382730621": [
-   "lancamento"
-  ],
   "382730630": [
-   "lancamento"
-  ],
-  "382730633": [
    "lancamento"
   ],
   "382730638": [
@@ -10071,52 +9955,17 @@
   "382730771": [
    "lancamento"
   ],
-  "382730779": [
-   "lancamento"
-  ],
   "382730784": [
-   "lancamento"
-  ],
-  "382730787": [
-   "lancamento"
-  ],
-  "382730793": [
    "lancamento"
   ],
   "382730797": [
    "lancamento"
   ],
   "382730802": [
-   "lancamento",
    "pre_venda"
   ],
   "382730810": [
-   "lancamento",
    "pre_venda"
-  ],
-  "382730815": [
-   "lancamento"
-  ],
-  "382730818": [
-   "lancamento"
-  ],
-  "382730826": [
-   "lancamento"
-  ],
-  "382730829": [
-   "lancamento"
-  ],
-  "382730837": [
-   "lancamento"
-  ],
-  "382730842": [
-   "lancamento"
-  ],
-  "382730848": [
-   "lancamento"
-  ],
-  "382730852": [
-   "lancamento"
   ],
   "382733536": [
    "lancamento"
@@ -17606,7 +17455,8 @@
    "lancamento"
   ],
   "386905798": [
-   "lancamento"
+   "lancamento",
+   "sob_encomenda"
   ],
   "386906287": [
    "lancamento"
@@ -22098,7 +21948,8 @@
    "lancamento"
   ],
   "386914633": [
-   "lancamento"
+   "lancamento",
+   "sob_encomenda"
   ],
   "386914636": [
    "lancamento"
@@ -38967,7 +38818,8 @@
    "sob_encomenda"
   ],
   "386967934": [
-   "lancamento"
+   "lancamento",
+   "sob_encomenda"
   ],
   "386967965": [
    "lancamento"
@@ -74806,7 +74658,8 @@
    "lancamento"
   ],
   "387520658": [
-   "lancamento"
+   "lancamento",
+   "sob_encomenda"
   ],
   "387520683": [
    "lancamento"
@@ -125849,6 +125702,6 @@
   ]
  },
  "source_products_walked": 52919,
- "updated_at": "2026-12-22T01:58:05.535794+00:00",
+ "updated_at": "2026-12-22T02:41:57.227576+00:00",
  "version": 1
 }
