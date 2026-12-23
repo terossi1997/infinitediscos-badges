@@ -878,9 +878,6 @@
   "335013080": [
    "sob_encomenda"
   ],
-  "335014699": [
-   "sob_encomenda"
-  ],
   "335015057": [
    "sob_encomenda"
   ],
@@ -1973,8 +1970,7 @@
    "sob_encomenda"
   ],
   "358210253": [
-   "lancamento",
-   "sob_encomenda"
+   "lancamento"
   ],
   "358210261": [
    "sob_encomenda"
@@ -2317,8 +2313,7 @@
    "sob_encomenda"
   ],
   "360197963": [
-   "lancamento",
-   "sob_encomenda"
+   "lancamento"
   ],
   "360198357": [
    "sob_encomenda"
@@ -2532,9 +2527,6 @@
    "sob_encomenda"
   ],
   "360947994": [
-   "sob_encomenda"
-  ],
-  "361071576": [
    "sob_encomenda"
   ],
   "361072183": [
@@ -2915,9 +2907,6 @@
   "362212066": [
    "sob_encomenda"
   ],
-  "362212352": [
-   "oferta"
-  ],
   "362217427": [
    "sob_encomenda"
   ],
@@ -2962,6 +2951,12 @@
    "sob_encomenda"
   ],
   "362219630": [
+   "sob_encomenda"
+  ],
+  "362219641": [
+   "sob_encomenda"
+  ],
+  "362219652": [
    "sob_encomenda"
   ],
   "362219678": [
@@ -3106,9 +3101,6 @@
   "362240618": [
    "sob_encomenda"
   ],
-  "362240626": [
-   "sob_encomenda"
-  ],
   "362240631": [
    "sob_encomenda"
   ],
@@ -3140,9 +3132,6 @@
    "sob_encomenda"
   ],
   "362241087": [
-   "sob_encomenda"
-  ],
-  "362241093": [
    "sob_encomenda"
   ],
   "362241265": [
@@ -3297,9 +3286,6 @@
   ],
   "364333913": [
    "lancamento"
-  ],
-  "364334316": [
-   "sob_encomenda"
   ],
   "364336102": [
    "lancamento"
@@ -22608,7 +22594,8 @@
    "lancamento"
   ],
   "386918408": [
-   "lancamento"
+   "lancamento",
+   "sob_encomenda"
   ],
   "386918411": [
    "lancamento"
@@ -50294,7 +50281,8 @@
    "lancamento"
   ],
   "387174468": [
-   "lancamento"
+   "lancamento",
+   "sob_encomenda"
   ],
   "387174536": [
    "lancamento",
@@ -66019,8 +66007,7 @@
    "lancamento"
   ],
   "387453318": [
-   "lancamento",
-   "pre_venda"
+   "lancamento"
   ],
   "387453365": [
    "lancamento"
@@ -122565,6 +122552,6 @@
   ]
  },
  "source_products_walked": 52807,
- "updated_at": "2026-12-23T04:03:54.459471+00:00",
+ "updated_at": "2026-12-23T04:41:05.013672+00:00",
  "version": 1
 }
