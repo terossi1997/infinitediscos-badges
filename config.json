@@ -2455,6 +2455,9 @@
   "361150196": [
    "sob_encomenda"
   ],
+  "361151217": [
+   "sob_encomenda"
+  ],
   "361152801": [
    "sob_encomenda"
   ],
@@ -2902,6 +2905,9 @@
   "362238252": [
    "sob_encomenda"
   ],
+  "362238277": [
+   "sob_encomenda"
+  ],
   "362238282": [
    "lancamento"
   ],
@@ -2927,6 +2933,9 @@
    "sob_encomenda"
   ],
   "362238995": [
+   "sob_encomenda"
+  ],
+  "362239007": [
    "sob_encomenda"
   ],
   "362239024": [
@@ -2959,6 +2968,9 @@
   "362240618": [
    "sob_encomenda"
   ],
+  "362240626": [
+   "sob_encomenda"
+  ],
   "362240631": [
    "sob_encomenda"
   ],
@@ -2966,6 +2978,9 @@
    "sob_encomenda"
   ],
   "362240784": [
+   "sob_encomenda"
+  ],
+  "362240796": [
    "sob_encomenda"
   ],
   "362240912": [
@@ -2987,6 +3002,9 @@
    "sob_encomenda"
   ],
   "362241087": [
+   "sob_encomenda"
+  ],
+  "362241093": [
    "sob_encomenda"
   ],
   "362241265": [
@@ -3144,9 +3162,6 @@
   ],
   "364336102": [
    "lancamento"
-  ],
-  "364336109": [
-   "sob_encomenda"
   ],
   "364336115": [
    "sob_encomenda"
@@ -10186,7 +10201,8 @@
    "lancamento"
   ],
   "386062809": [
-   "lancamento"
+   "lancamento",
+   "sob_encomenda"
   ],
   "386062816": [
    "lancamento"
@@ -11174,7 +11190,8 @@
    "lancamento"
   ],
   "386108288": [
-   "lancamento"
+   "lancamento",
+   "sob_encomenda"
   ],
   "386108303": [
    "lancamento"
@@ -24520,7 +24537,8 @@
    "lancamento"
   ],
   "386924360": [
-   "lancamento"
+   "lancamento",
+   "sob_encomenda"
   ],
   "386924367": [
    "lancamento"
@@ -36759,7 +36777,8 @@
    "sob_encomenda"
   ],
   "387002354": [
-   "lancamento"
+   "lancamento",
+   "sob_encomenda"
   ],
   "387002384": [
    "lancamento"
@@ -43772,8 +43791,7 @@
    "lancamento"
   ],
   "387082854": [
-   "lancamento",
-   "sob_encomenda"
+   "lancamento"
   ],
   "387082918": [
    "lancamento",
@@ -110965,6 +110983,6 @@
   ]
  },
  "source_products_walked": 49429,
- "updated_at": "2026-12-27T08:37:13.239857+00:00",
+ "updated_at": "2026-12-27T09:13:41.112502+00:00",
  "version": 1
 }
