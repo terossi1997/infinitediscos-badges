@@ -37856,6 +37856,9 @@
   "387030154": [
    "lancamento"
   ],
+  "387030165": [
+   "lancamento"
+  ],
   "387030187": [
    "lancamento"
   ],
@@ -105993,9 +105996,6 @@
   "387819793": [
    "lancamento"
   ],
-  "387819799": [
-   "lancamento"
-  ],
   "387819805": [
    "lancamento"
   ],
@@ -106739,7 +106739,7 @@
    "lancamento"
   ]
  },
- "source_products_walked": 48684,
- "updated_at": "2026-12-31T08:48:37.345959+00:00",
+ "source_products_walked": 48683,
+ "updated_at": "2026-12-31T09:04:19.518780+00:00",
  "version": 1
 }
